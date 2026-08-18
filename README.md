@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚗 Mustard's Rental Car Services — Fleet Operations & Booking Hub
 
-## Getting Started
+A full-stack vehicle rental and fleet management platform built to streamline reservations, revenue tracking, and live fleet status for car rental businesses.
 
-First, run the development server:
+🔗 **Live Site:** [mustards-car-rental.vercel.app](https://mustards-car-rental.vercel.app/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎯 About This Project
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Mustard's Rental Car Services is an operational web application built to solve disorganized vehicle tracking, manual booking entries, and revenue reporting. It features a customer-facing reservation portal alongside a PIN-protected administrative dashboard for fleet owners.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## ✨ Features
 
-To learn more about Next.js, take a look at the following resources:
+* **Dual-Panel Architecture:** Dedicated customer vehicle reservation portal and a secure owner operations hub.
+* **Extensive Fleet Catalog:** 50+ preset vehicles categorized into SUVs, Sedans, Hatchbacks, Crossovers, and Pickup Trucks across top automotive brands.
+* **Instant Dynamic Calculations:** Real-time rental price and duration calculations based on daily vehicle rates.
+* **Owner Operations Dashboard:** Live status updates (*Booked*, *Active / On Road*, *Returned*, *Cancelled*), multi-field search, and instant delete controls.
+* **Revenue & Tax Reporting:** One-click **CSV Report Download** for accounting, gross volume tracking, and financial analytics.
+* **Cloud Database Persistence:** Integrated with Supabase PostgreSQL for real-time data synchronization across all devices.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Tech Stack
 
-## Deploy on Vercel
+| Layer | Technology |
+| :--- | :--- |
+| **Framework** | Next.js (App Router) / React / TypeScript |
+| **Styling** | Tailwind CSS |
+| **Database** | Supabase (PostgreSQL) |
+| **Deployment** | Vercel |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+
+All Rights Reserved. This code is publicly viewable for portfolio and demo purposes only.
+
+---
+
+## 👤 Author
+
+**Muhammad Mustafa Khan**  
+*AI-Empowered Full-Stack Developer & Computer Networks & Security Student @ SSUET*
+
+* **GitHub:** [@mustard-collab](https://github.com/mustard-collab)
+* **Portfolio:** [mustard-collab.github.io/portfolio](https://mustard-collab.github.io/portfolio)
